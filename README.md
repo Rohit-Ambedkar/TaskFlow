@@ -1,168 +1,173 @@
-\# TaskFlow - To-Do List Application
+# 🚀 TaskFlow - Full Stack To-Do List Application
 
+TaskFlow is a full-stack task management application built to help users create, organize, update, and track their daily tasks efficiently.
 
+## 🌐 Live Project Links
 
-TaskFlow is a full-stack To-Do List application developed using React.js, Node.js, Express.js, and MongoDB.
+- **Live Website:** https://taskflow-web-app-2026.netlify.app/
+- **Backend API:** https://taskflow-backend-jvlj.onrender.com/
+- **GitHub Repository:** https://github.com/Rohit-Ambedkar/TaskFlow
 
+## ✨ Features
 
+- Create new tasks.
+- View all tasks.
+- Update existing tasks.
+- Delete tasks.
+- Mark tasks as Pending or Completed.
+- Search tasks by title.
+- Set task priority (Low, Medium, High).
+- Set task due date.
+- Responsive user interface.
+- MongoDB Atlas database integration.
+- Backend validation and error handling.
 
-\## Features
+## 🛠️ Technology Stack
 
+### Frontend
+- React.js
+- Vite
+- Axios
+- CSS
+- Lucide React
 
+### Backend
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
 
-\- Create new tasks
+### Deployment
+- Netlify - Frontend Hosting
+- Render - Backend Hosting
+- MongoDB Atlas - Cloud Database
 
-\- View all tasks
+## 📁 Project Structure
 
-\- Update tasks
-
-\- Delete tasks
-
-\- Mark tasks as completed or pending
-
-\- Search tasks by title
-
-\- Set task priority (Low, Medium, High)
-
-\- Set task due date
-
-\- Responsive user interface
-
-\- MongoDB database integration
-
-
-
-\## Tech Stack
-
-
-
-\### Frontend
-
-\- React.js
-
-\- Vite
-
-\- Axios
-
-\- CSS
-
-\- Lucide React
-
-
-
-\### Backend
-
-\- Node.js
-
-\- Express.js
-
-\- MongoDB
-
-\- Mongoose
-
-
-
-\## Project Structure
-
-
-
+```text
 TaskFlow/
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── server.js
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
 
-\- client/
+## ⚙️ Installation and Setup
 
-\- server/
+### 1. Clone Repository
 
-\- README.md
+```bash
+git clone https://github.com/Rohit-Ambedkar/TaskFlow.git
+cd TaskFlow
+```
 
-\- .gitignore
+### 2. Backend Setup
 
-
-
-\## Installation and Setup
-
-
-
-\### Backend Setup
-
-
-
+```bash
 cd server
-
 npm install
+```
 
+Create a `.env` file inside the server directory:
 
-
-Create a .env file:
-
-
-
+```env
 PORT=5000
+MONGO_URI=your_mongodb_connection_string
+```
 
-MONGO\_URI=your\_mongodb\_connection\_string
+Start the backend:
 
-
-
-Start backend:
-
-
-
+```bash
 npm run dev
+```
 
+### 3. Frontend Setup
 
+Open another terminal:
 
-\### Frontend Setup
-
-
-
+```bash
 cd client
-
 npm install
+```
 
+Create a `.env` file inside the client directory:
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+Start the frontend:
+
+```bash
 npm run dev
+```
 
+Open the local website at:
 
+```text
+http://localhost:5173/
+```
 
-\## API Endpoints
-
-
+## 🔗 API Documentation
 
 | Method | Endpoint | Description |
-
 |---|---|---|
-
-| POST | /api/tasks | Create task |
-
+| POST | /api/tasks | Create a new task |
 | GET | /api/tasks | Get all tasks |
-
 | GET | /api/tasks/:id | Get task by ID |
-
 | PUT | /api/tasks/:id | Update task |
-
 | PATCH | /api/tasks/:id/status | Update task status |
-
 | DELETE | /api/tasks/:id | Delete task |
 
+## 🔐 Environment Variables
 
+| Variable | Description |
+|---|---|
+| PORT | Backend server port |
+| MONGO_URI | MongoDB connection string |
+| VITE_API_URL | Frontend API base URL |
 
-\## Challenges and Decisions
+## 🧠 Challenges and Technical Decisions
 
+- Connected MongoDB Atlas for cloud database storage.
+- Organized backend code into routes, controllers, and services.
+- Used Axios for frontend and backend communication.
+- Implemented validation and centralized error handling.
+- Used environment variables to manage configuration.
+- Deployed the frontend and backend separately.
 
+## 🚀 Deployment Information
 
-\- Integrated MongoDB Atlas for cloud database storage.
+The application is deployed using:
 
-\- Organized backend using routes, controllers, and services.
+- **Frontend:** Netlify
+- **Backend:** Render
+- **Database:** MongoDB Atlas
 
-\- Used Axios for frontend and backend communication.
+## 👨‍💻 Author
 
-\- Implemented input validation and error handling.
+**Rohit Ambedkar**
 
-\- Used environment variables for configuration.
+GitHub: https://github.com/Rohit-Ambedkar
 
+---
 
-
-\## Author
-
-
-
-TaskFlow - Full Stack To-Do List Project
-
+⭐ Thank you for checking out TaskFlow!
